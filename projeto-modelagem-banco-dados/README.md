@@ -14,7 +14,7 @@ O escopo cobre:
 
 O esquema é um exercício autônomo de banco de dados. Não altera nem conecta o site estático, o formulário HTML ou qualquer serviço externo.
 
-[Baixar a documentação completa em PDF](ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf) — inclui o diagrama, a modelagem, as considerações e os apêndices SQL.
+[Baixar a versão resumida em uma folha A3](ONG-Esperanca-Modelo-ER-uma-folha.pdf) — inclui o DER completo e notas de escopo e normalização. O [PDF completo](ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf) também está disponível, com toda a documentação e apêndices SQL.
 
 ## Minimundo
 
@@ -221,6 +221,7 @@ Para inspecionar as tabelas, conecte-se com `psql -d ong_esperanca` e execute `\
 ## Arquivos
 
 - [`diagrama-der.svg`](diagrama-der.svg) — exportação vetorial legível do diagrama lógico.
+- [`ONG-Esperanca-Modelo-ER-uma-folha.pdf`](ONG-Esperanca-Modelo-ER-uma-folha.pdf) — resumo de uma folha A3 para envio ou impressão.
 - [`ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf`](ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf) — versão pronta para impressão e envio acadêmico.
 - [`esquema.sql`](esquema.sql) — DDL das tabelas, chaves, restrições e índices.
 - [`dados-exemplo.sql`](dados-exemplo.sql) — registros fictícios para explorar os relacionamentos.

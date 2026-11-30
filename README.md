@@ -26,7 +26,7 @@ Os valores exibidos nos campos são exemplos fictícios. O CPF `22222222222` e o
 
 O portfólio também inclui uma modelagem relacional do minimundo da ONG Esperança, com voluntários, participantes, projetos sociais, atividades, campanhas, doações e responsáveis financeiros/jurídicos. O projeto documenta entidades, relacionamentos, suposições e normalização até a 3FN, além de fornecer o DER em Mermaid e SVG e DDL para PostgreSQL.
 
-Consulte [`projeto-modelagem-banco-dados/README.md`](projeto-modelagem-banco-dados/README.md) para a documentação completa, baixe a [versão em PDF](projeto-modelagem-banco-dados/ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf) ou abra o [diagrama ER em SVG](projeto-modelagem-banco-dados/diagrama-der.svg). Para criar o esquema e carregar os registros demonstrativos fictícios, com PostgreSQL instalado, execute na raiz do repositório:
+Consulte [`projeto-modelagem-banco-dados/README.md`](projeto-modelagem-banco-dados/README.md) para a documentação completa, baixe o [resumo em uma folha A3](projeto-modelagem-banco-dados/ONG-Esperanca-Modelo-ER-uma-folha.pdf) ou o [PDF completo](projeto-modelagem-banco-dados/ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf), ou abra o [diagrama ER em SVG](projeto-modelagem-banco-dados/diagrama-der.svg). Para criar o esquema e carregar os registros demonstrativos fictícios, com PostgreSQL instalado, execute na raiz do repositório:
 
 ```bash
 createdb ong_esperanca
