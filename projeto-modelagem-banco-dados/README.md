@@ -24,7 +24,7 @@ Projetos podem ter campanhas de arrecadação e cada campanha pode receber vári
 
 ## Modelo entidade-relacionamento
 
-![Diagrama ER lógico da ONG Esperança](diagrama-der.svg)
+![Diagrama ER lógico da ONG Esperança](diagrama-der.png)
 
 ```mermaid
 erDiagram
@@ -221,6 +221,7 @@ Para inspecionar as tabelas, conecte-se com `psql -d ong_esperanca` e execute `\
 ## Arquivos
 
 - [`diagrama-der.svg`](diagrama-der.svg) — exportação vetorial legível do diagrama lógico.
+- [`diagrama-der.png`](diagrama-der.png) — exportação raster em alta resolução para envio em plataformas acadêmicas.
 - [`ONG-Esperanca-Modelo-ER-uma-folha.pdf`](ONG-Esperanca-Modelo-ER-uma-folha.pdf) — resumo de uma folha A3 para envio ou impressão.
 - [`ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf`](ONG-Esperanca-Modelagem-de-Banco-de-Dados.pdf) — versão pronta para impressão e envio acadêmico.
 - [`esquema.sql`](esquema.sql) — DDL das tabelas, chaves, restrições e índices.
